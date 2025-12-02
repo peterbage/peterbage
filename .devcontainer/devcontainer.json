@@ -1,0 +1,17 @@
+
+{
+//Name this confirguration
+"name":Codespace for skills",
+"customization":{
+"vscode": {
+"extension": [
+"GitHub.copilot",
+"hashicorp.terraform"
+]
+}
+},
+"features": {
+"gher.io/devcontainers/features/terraform:1": {},
+"gher.io/devcontainers/features/azure-cli:1":{}
+}
+}
